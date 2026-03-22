@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Контакты — Стройка храма</title>
+    <meta name="description" content="Контакты проекта строительства храма." />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+    <script defer src="../assets/js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Перейти к содержимому</a>
+
+    <header class="site-header">
+      <div class="container header-row">
+        <a class="brand" href="../index.html" aria-label="На главную">
+          <span class="brand-mark" aria-hidden="true">⛪</span>
+          <span class="brand-text">Стройка храма</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false">
+          Меню
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Навигация по сайту">
+          <a class="nav-link" href="../index.html">Главная</a>
+          <a class="nav-link" href="./stages.html">Этапы</a>
+          <a class="nav-link" href="./finishing.html">Отделка</a>
+          <a class="nav-link" href="./gallery.html">Галерея</a>
+          <a class="nav-link is-active" href="./contacts.html">Контакты</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="content" class="page">
+      <div class="container">
+        <p class="breadcrumbs"><a href="../index.html">Главная</a> / Контакты</p>
+        <h1>Контакты</h1>
+        <p class="muted">
+          Заполните реквизиты/контакты. Форма ниже работает как “mailto:” (открывает почтовый
+          клиент) — без сервера.
+        </p>
+
+        <section class="section" style="padding-bottom: 0">
+          <div class="grid-2">
+            <div class="panel">
+              <h2 class="h3">Контактная информация</h2>
+              <ul class="checklist">
+                <li><strong>Ответственный:</strong> (ФИО)</li>
+                <li><strong>Телефон:</strong> (номер)</li>
+                <li><strong>Email:</strong> (почта)</li>
+                <li><strong>Адрес:</strong> (адрес стройки/прихода)</li>
+              </ul>
+              <p class="muted">Если нужно — добавим карту и реквизиты для пожертвований.</p>
+            </div>
+
+            <div class="panel">
+              <h2 class="h3">Написать сообщение</h2>
+              <form class="form" action="mailto:example@example.com" method="post" enctype="text/plain">
+                <label>
+                  Ваше имя
+                  <input name="name" autocomplete="name" required />
+                </label>
+                <label>
+                  Email для ответа
+                  <input type="email" name="email" autocomplete="email" required />
+                </label>
+                <label>
+                  Сообщение
+                  <textarea name="message" required></textarea>
+                </label>
+                <button class="btn btn-primary" type="submit">Отправить</button>
+                <p class="muted" style="margin: 0">
+                  Чтобы отправка шла без почтового клиента, понадобится небольшой сервер (могу
+                  добавить позже).
+                </p>
+              </form>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <p class="muted">© <span data-year></span> Стройка храма.</p>
+        <a class="muted" href="../index.html">На главную</a>
+      </div>
+    </footer>
+  </body>
+</html>
+
